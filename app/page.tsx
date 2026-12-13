@@ -42,7 +42,7 @@ function Hero() {
   return (
     <section className="relative overflow-hidden">
       <div className="mx-auto grid max-w-[84rem] items-center gap-12 px-5 pb-16 pt-12 sm:px-8 lg:grid-cols-[1.05fr_1fr] lg:gap-16 lg:pb-24 lg:pt-20">
-        <div>
+        <div className="hero-in">
           <p className="mb-6 inline-flex items-center gap-2 rounded-full bg-white px-4 py-1.5 text-sm font-medium text-ocean ring-1 ring-line">
             <span className="size-2 rounded-full bg-sun" />
             Working together. Rising together.
@@ -60,7 +60,7 @@ function Hero() {
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
             <a
               href="#get-support"
-              className="inline-flex h-14 items-center justify-center rounded-full bg-sun px-8 text-base font-semibold text-white shadow-lg shadow-sun/25 transition hover:bg-sun-dark"
+              className="inline-flex h-14 items-center justify-center rounded-full bg-sun px-8 text-base font-semibold text-white shadow-lg shadow-sun/25 transition hover:-translate-y-0.5 hover:bg-sun-dark"
             >
               Get Support
             </a>
@@ -73,7 +73,7 @@ function Hero() {
           </div>
         </div>
 
-        <div className="relative">
+        <div className="hero-in-img relative">
           <SunRays className="absolute -top-16 left-1/2 w-[120%] -translate-x-1/2 text-peach/70" />
           <div className="relative overflow-hidden rounded-[2rem] shadow-2xl shadow-ink/15">
             <Image
@@ -101,7 +101,7 @@ function Hero() {
 function Fork() {
   return (
     <section aria-label="Choose your path" className="px-5 pb-20 sm:px-8">
-      <div className="mx-auto grid max-w-7xl gap-5 md:grid-cols-2">
+      <div data-reveal-group className="mx-auto grid max-w-7xl gap-5 md:grid-cols-2">
         <PathCard
           id="get-support"
           tone="ocean"
@@ -183,7 +183,7 @@ function Stakes() {
   return (
     <section className="bg-ink px-5 py-24 text-white sm:px-8 lg:py-32">
       <div className="mx-auto max-w-7xl">
-        <div className="max-w-3xl">
+        <div data-reveal className="max-w-3xl">
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-peach">
             The problem
           </p>
@@ -198,7 +198,7 @@ function Stakes() {
             </span>
           </p>
         </div>
-        <div className="mt-14 grid gap-4 md:grid-cols-3">
+        <div data-reveal-group className="mt-14 grid gap-4 md:grid-cols-3">
           {pains.map((p, i) => (
             <div
               key={p.title}
@@ -221,7 +221,7 @@ function Guide() {
   return (
     <section id="about" className="px-5 py-24 sm:px-8 lg:py-32">
       <div className="mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-2 lg:gap-20">
-        <div className="relative order-2 lg:order-1">
+        <div data-reveal className="relative order-2 lg:order-1">
           <Image
             src={leadership}
             alt="Co-leaders Lea Murray Quintana and Ramon Quintana"
@@ -238,7 +238,7 @@ function Guide() {
           </p>
         </div>
 
-        <div className="order-1 lg:order-2">
+        <div data-reveal className="order-1 lg:order-2">
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-sun">
             Your guide
           </p>
@@ -257,7 +257,7 @@ function Guide() {
             their spirit, and their need for rest, from Richmond to Mazatlán.
           </p>
 
-          <dl className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-3">
+          <dl data-reveal-group className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-3">
             {proof.map((item) => (
               <div key={item.label} className="rounded-2xl bg-white p-5 ring-1 ring-line">
                 <dt className="sr-only">{item.label}</dt>
@@ -293,7 +293,7 @@ function Programs() {
   return (
     <section id="programs" className="bg-white px-5 py-24 sm:px-8 lg:py-32">
       <div className="mx-auto max-w-7xl">
-        <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+        <div data-reveal className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div className="max-w-2xl">
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-sun">
               Three pillars
@@ -315,7 +315,7 @@ function Programs() {
           </div>
         </div>
 
-        <div className="mt-14 grid gap-6 lg:grid-cols-3">
+        <div data-reveal-group className="mt-14 grid gap-6 lg:grid-cols-3">
           {programs.map((p) => (
             <article
               key={p.id}
@@ -350,7 +350,7 @@ function Programs() {
           ))}
         </div>
 
-        <div className="mt-6 grid gap-6 rounded-[2rem] bg-ocean-soft p-8 sm:p-10 md:grid-cols-[1fr_auto] md:items-center">
+        <div data-reveal className="mt-6 grid gap-6 rounded-[2rem] bg-ocean-soft p-8 sm:p-10 md:grid-cols-[1fr_auto] md:items-center">
           <div>
             <h3 className="text-xl font-semibold">
               Collaborising Cares &amp; Advocacy
@@ -391,7 +391,7 @@ function Plan() {
   return (
     <section id="plan" className="px-5 py-24 sm:px-8 lg:py-32">
       <div className="mx-auto max-w-7xl">
-        <div className="mx-auto max-w-2xl text-center">
+        <div data-reveal className="mx-auto max-w-2xl text-center">
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-sun">
             The plan
           </p>
@@ -400,7 +400,7 @@ function Plan() {
           </h2>
         </div>
 
-        <div className="mt-14 grid gap-6 lg:grid-cols-2">
+        <div data-reveal-group className="mt-14 grid gap-6 lg:grid-cols-2">
           <StepsCard
             label="If you need support"
             steps={participantSteps}
@@ -482,7 +482,7 @@ function Transformation() {
   return (
     <section className="bg-white px-5 py-24 sm:px-8 lg:py-32">
       <div className="mx-auto max-w-7xl">
-        <div className="grid items-center gap-12 lg:grid-cols-[1fr_1.1fr] lg:gap-20">
+        <div data-reveal-group className="grid items-center gap-12 lg:grid-cols-[1fr_1.1fr] lg:gap-20">
           <div className="relative">
             <Image
               src={cares}
@@ -518,7 +518,7 @@ function Transformation() {
           </div>
         </div>
 
-        <div className="mt-24 grid gap-5 md:grid-cols-2">
+        <div data-reveal-group className="mt-24 grid gap-5 md:grid-cols-2">
           <div className="rounded-[2rem] bg-cream p-8 ring-1 ring-line sm:p-10">
             <h3 className="font-semibold text-muted">Without support</h3>
             <ul className="mt-6 space-y-4 text-lg">
@@ -560,7 +560,7 @@ function Transformation() {
 function LeadMagnet() {
   return (
     <section className="px-5 py-24 sm:px-8">
-      <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[2.5rem] bg-ink px-6 py-14 text-white sm:px-14 lg:py-20">
+      <div data-reveal className="relative mx-auto max-w-7xl overflow-hidden rounded-[2.5rem] bg-ink px-6 py-14 text-white sm:px-14 lg:py-20">
         <SunRays className="pointer-events-none absolute -bottom-10 -right-20 w-[34rem] text-peach/25" />
         <div className="relative grid items-center gap-12 lg:grid-cols-2">
           <div>
@@ -587,7 +587,7 @@ function LeadMagnet() {
 function FinalCta() {
   return (
     <section className="px-5 pb-24 sm:px-8">
-      <div className="mx-auto max-w-3xl text-center">
+      <div data-reveal className="mx-auto max-w-3xl text-center">
         <h2 className="text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">
           Real freedom is possible.{" "}
           <span className="text-sun">Let&apos;s rise together.</span>

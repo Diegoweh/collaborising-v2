@@ -61,7 +61,7 @@ export function Button({
   size = "md",
   className = "",
 }: ButtonProps) {
-  const cls = `inline-flex items-center justify-center rounded-full font-semibold transition ${
+  const cls = `inline-flex items-center justify-center rounded-full font-semibold transition hover:-translate-y-0.5 ${
     size === "lg" ? "h-14 px-8" : "h-12 px-7"
   } ${variants[variant]} ${className}`;
 
@@ -104,7 +104,7 @@ export function PageHero({
   return (
     <section className="relative overflow-hidden px-5 pb-20 pt-14 sm:px-8 lg:pb-28 lg:pt-20">
       <div className={`${container} grid items-center gap-12 lg:grid-cols-[1.1fr_1fr] lg:gap-16`}>
-        <div>
+        <div className="hero-in">
           <Eyebrow>{eyebrow}</Eyebrow>
           <h1 className="mt-4 text-4xl font-semibold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
             {title}
@@ -114,7 +114,7 @@ export function PageHero({
           </div>
           {children && <div className="mt-9 flex flex-col gap-3 sm:flex-row">{children}</div>}
         </div>
-        <div className="relative">
+        <div className="hero-in-img relative">
           <SunRays className="absolute -top-14 left-1/2 w-[115%] -translate-x-1/2 text-peach/60" />
           <Image
             src={image}
@@ -142,7 +142,7 @@ export function CtaBand({
 }) {
   return (
     <section className="px-5 py-24 sm:px-8">
-      <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[2.5rem] bg-ocean px-6 py-16 text-center text-white sm:px-14">
+      <div data-reveal className="relative mx-auto max-w-7xl overflow-hidden rounded-[2.5rem] bg-ocean px-6 py-16 text-center text-white sm:px-14">
         <SunRays className="pointer-events-none absolute -bottom-12 left-1/2 w-[36rem] -translate-x-1/2 text-white/15" />
         <div className="relative mx-auto max-w-2xl">
           <h2 className="text-3xl font-semibold leading-tight tracking-tight sm:text-5xl">

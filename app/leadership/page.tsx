@@ -107,7 +107,7 @@ export default function LeadershipPage() {
       </PageHero>
 
       <section className="bg-white px-5 py-24 sm:px-8 lg:py-28">
-        <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-2">
+        <div data-reveal-group className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-2">
           {leaders.map((l) => (
             <article key={l.name} className="flex flex-col rounded-[2rem] bg-cream p-8 ring-1 ring-line sm:p-10">
               <div className="flex items-center gap-5">
@@ -140,7 +140,7 @@ export default function LeadershipPage() {
 
       <section id="advocacy" className="px-5 py-24 sm:px-8 lg:py-32">
         <div className="mx-auto grid max-w-7xl gap-14 lg:grid-cols-[1fr_1.4fr] lg:gap-20">
-          <div className="lg:sticky lg:top-32 lg:self-start">
+          <div data-reveal className="lg:sticky lg:top-32 lg:self-start">
             <Eyebrow>Empowering change</Eyebrow>
             <H2>Advocacy that shapes policy.</H2>
             <p className="mt-6 text-lg leading-relaxed text-muted">
@@ -156,7 +156,7 @@ export default function LeadershipPage() {
             </figure>
           </div>
 
-          <ol className="relative space-y-4 before:absolute before:bottom-6 before:left-[7px] before:top-6 before:w-px before:bg-line">
+          <ol data-reveal-group className="relative space-y-4 before:absolute before:bottom-6 before:left-[7px] before:top-6 before:w-px before:bg-line">
             {advocacy.map((a) => (
               <li key={a.title} className="relative pl-10">
                 <span className="absolute left-0 top-7 size-[15px] rounded-full border-4 border-cream bg-sun" aria-hidden />

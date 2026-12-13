@@ -75,7 +75,7 @@ export default function AboutPage() {
 
       {/* Origin */}
       <section className="bg-white px-5 py-24 sm:px-8 lg:py-28">
-        <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[1fr_1.3fr] lg:gap-20">
+        <div data-reveal-group className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[1fr_1.3fr] lg:gap-20">
           <div>
             <Eyebrow>Who we are</Eyebrow>
             <H2>Collaborate + rising.</H2>
@@ -105,7 +105,7 @@ export default function AboutPage() {
       {/* Mazatlán / Collaborising Cares */}
       <section id="cares" className="bg-ink px-5 py-24 text-white sm:px-8 lg:py-32">
         <div className="mx-auto max-w-7xl">
-          <div className="grid gap-10 lg:grid-cols-2 lg:items-end">
+          <div data-reveal-group className="grid gap-10 lg:grid-cols-2 lg:items-end">
             <div>
               <Eyebrow tone="peach">Our Mazatlán work</Eyebrow>
               <H2>Human dignity knows no borders.</H2>
@@ -120,7 +120,7 @@ export default function AboutPage() {
             </p>
           </div>
 
-          <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div data-reveal-group className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {services.map((s, i) => (
               <div key={s.title} className="rounded-3xl bg-white/[0.05] p-7 ring-1 ring-white/10">
                 <span className="text-sm font-semibold text-peach">0{i + 1}</span>
@@ -133,11 +133,11 @@ export default function AboutPage() {
           {/* Gallery */}
           {/* Justified rows: each photo's width follows its aspect ratio, so nothing is cropped */}
           <div className="mt-16 space-y-4">
-            <div className="flex flex-col gap-4 md:flex-row">
+            <div data-reveal-group className="flex flex-col gap-4 md:flex-row">
               <Photo src={caresStation} alt="Immigrants resting with their belongings at a bus station in Mazatlán" />
               <Photo src={senegal} alt="A young man from Senegal resting on a curb with his bags" caption="Immigrants from Senegal moving through Mexico" />
             </div>
-            <div className="flex flex-col gap-4 md:flex-row">
+            <div data-reveal-group className="flex flex-col gap-4 md:flex-row">
               <Photo src={caresRest} alt="A young man giving a thumbs up while resting indoors" />
               <Photo src={honduras} alt="A Honduran immigrant family holding gifts" caption="A Honduran immigrant family" />
             </div>
@@ -150,7 +150,7 @@ export default function AboutPage() {
 
       {/* Story */}
       <section className="px-5 py-24 sm:px-8 lg:py-32">
-        <div className="mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-[1fr_1.1fr] lg:gap-20">
+        <div data-reveal-group className="mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-[1fr_1.1fr] lg:gap-20">
           <div className="grid grid-cols-2 gap-4">
             <Image src={natashaA} alt="NaTasha with a member of the Collaborising team" placeholder="blur" sizes="(min-width: 1024px) 22vw, 50vw" className="h-auto w-full rounded-3xl" />
             <Image src={natashaB} alt="NaTasha smiling during her recovery" placeholder="blur" sizes="(min-width: 1024px) 22vw, 50vw" className="mt-12 h-auto w-full rounded-3xl" />
@@ -186,7 +186,7 @@ export default function AboutPage() {
       {/* Transparency */}
       <section className="bg-white px-5 py-24 sm:px-8">
         <div className="mx-auto max-w-7xl">
-          <div className="grid gap-12 lg:grid-cols-[1fr_1.4fr]">
+          <div data-reveal className="grid gap-12 lg:grid-cols-[1fr_1.4fr]">
             <div>
               <Eyebrow>Transparency</Eyebrow>
               <H2>What we are, and what we are not.</H2>
@@ -195,13 +195,13 @@ export default function AboutPage() {
                 operate with legal integrity.
               </p>
             </div>
-            <div className="grid gap-4">
+            <div data-reveal-group className="grid gap-4">
               <Fact ok title="A registered U.S. 501(c)(3) nonprofit." body="EIN 81-5346642." />
               <Fact ok title="Humanitarian aid, translation, legal transit support, and emergency medical advocacy." body="We meet people where they are with practical help." />
               <Fact title="Not an immigrant smuggling operation." body="We do not transport anyone across borders illegally." />
             </div>
           </div>
-          <div className="mt-14 grid items-center gap-6 rounded-[2rem] bg-cream p-8 ring-1 ring-line sm:p-10 lg:grid-cols-[1fr_auto]">
+          <div data-reveal className="mt-14 grid items-center gap-6 rounded-[2rem] bg-cream p-8 ring-1 ring-line sm:p-10 lg:grid-cols-[1fr_auto]">
             <div>
               <h3 className="text-xl font-semibold">Your gift turns compassion into action.</h3>
               <ul className="mt-4 flex flex-wrap gap-2">

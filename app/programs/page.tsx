@@ -82,7 +82,7 @@ export default function ProgramsPage() {
 
       {/* Quick jump */}
       <nav aria-label="Programs" className="px-5 sm:px-8">
-        <ul className="mx-auto grid max-w-7xl gap-3 sm:grid-cols-3">
+        <ul data-reveal-group className="mx-auto grid max-w-7xl gap-3 sm:grid-cols-3">
           {programs.map((p, i) => (
             <li key={p.id}>
               <a
@@ -111,6 +111,7 @@ export default function ProgramsPage() {
               <section
                 key={p.id}
                 id={p.id}
+                data-reveal-group
                 className="grid items-center gap-10 lg:grid-cols-2 lg:gap-20"
               >
                 <div className={`relative ${flip ? "lg:order-2" : ""}`}>
@@ -166,11 +167,11 @@ export default function ProgramsPage() {
       {/* Beyond the three pillars */}
       <section className="bg-white px-5 py-24 sm:px-8 lg:py-28">
         <div className="mx-auto max-w-7xl">
-          <div className="max-w-2xl">
+          <div data-reveal className="max-w-2xl">
             <Eyebrow>Beyond the pillars</Eyebrow>
             <H2>We also show up in crisis, and in city hall.</H2>
           </div>
-          <div className="mt-12 grid gap-6 md:grid-cols-2">
+          <div data-reveal-group className="mt-12 grid gap-6 md:grid-cols-2">
             <FeatureCard
               image={caresGroup}
               title="Collaborising Cares"

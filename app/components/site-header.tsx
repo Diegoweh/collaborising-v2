@@ -18,7 +18,7 @@ export function SiteHeader() {
         </a>
       </div>
 
-      <header className="sticky top-0 z-50 border-b border-line/70 bg-cream/85 backdrop-blur-md">
+      <header className="site-header sticky top-0 z-50 border-b border-line/70 bg-cream/85 backdrop-blur-md">
         <div className="mx-auto flex h-20 max-w-[84rem] items-center justify-between gap-6 px-5 sm:px-8">
           <Link href="/" aria-label="Collaborising home" className="shrink-0">
             <Image

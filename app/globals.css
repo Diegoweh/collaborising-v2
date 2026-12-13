@@ -1,26 +1,42 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* Brand palette taken from the current collaborising.org theme */
+@theme {
+  --color-sun: #f76732; /* accent: hsl(16 92% 58%) */
+  --color-sun-dark: #e0531f;
+  --color-peach: #ffa368; /* light accent: hsl(23 100% 70%) */
+  --color-peach-soft: #fff1e7;
+  --color-ocean: #004bad; /* dark accent: hsl(214 100% 34%) */
+  --color-ocean-soft: #e8f0fb;
+  --color-ink: #0b1b33;
+  --color-muted: #55627a;
+  --color-cream: #fbf8f4;
+  --color-line: #e7e1d8;
+
+  --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-cream);
+  color: var(--color-ink);
+}
+
+::selection {
+  background: var(--color-peach);
+  color: var(--color-ink);
+}
+
+section[id] {
+  scroll-margin-top: 6rem;
+}
+
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
 }
